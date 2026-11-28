@@ -113,7 +113,7 @@ Verify the binary:
 > [!TIP]
 > Install `wsb` to your `PATH` for global access:
 > ```bash
-> cp wsb ~/.local/bin/   # or: sudo cp wsb /usr/local/bin/
+> sudo cp wsb /usr/local/bin/
 > ```
 
 > [!NOTE]
