@@ -1,0 +1,1 @@
+wsb.exe server -c config.server.toml
