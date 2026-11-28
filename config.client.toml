@@ -3,10 +3,10 @@
 # ===============================================
 
 # Remote WebSocket URL (e.g. Cloudflare tunnel URL or direct domain)
-ws_url = "wss://xxx-xxx-xxx.trycloudflare.com"
+ws_url = "wss://accommodation-commissioners-quit-crafts.trycloudflare.com"
 
 # Secret token matching the server config
-token = "<your_token>"
+token = "173e258c932daccfc3a60060cadba8d4b94f25972f70f0978f211c6510187da2"
 
 # Optional: SOCKS5 Dynamic Proxy
 # Enables transparent tunneling to ANY remote host/port through a single local port!
