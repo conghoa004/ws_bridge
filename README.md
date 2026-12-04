@@ -56,8 +56,8 @@ This package includes the pre-built **Linux x86_64** executable [`wsb`](wsb) alo
 ## 📐 Architecture & Data Flow
 
 ```text
-  Local Machine (Client)                           Remote Linux Host (Server)
-  ======================                           ==========================
+  Local Machine (Client)                           
+  ======================                           
 
   [ MySQL / DBeaver   ] ─ TCP :13306 ─┐
   [ Redis CLI         ] ─ TCP :16379 ─┤
