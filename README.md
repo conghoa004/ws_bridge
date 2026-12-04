@@ -56,8 +56,8 @@ This repository/package includes the ready-to-run Windows executable [`wsb.exe`]
 ## 📐 Architecture & Data Flow
 
 ```text
-  Local Machine (Client)                           Remote Host (Server)
-  ======================                           ====================
+  Local Machine (Client)                           
+  ======================                           
 
   [ MySQL / DBeaver   ] ─ TCP :13306 ─┐
   [ Redis CLI         ] ─ TCP :16379 ─┤
